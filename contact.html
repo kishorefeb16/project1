@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterprise Intake & Contact | BINTECH Solutions</title>
+  <meta name="description" content="Reach out to BINTECH Solutions technical team to scope your data engineering migrations, RAG models, or Power BI semantic dashboard reporting projects.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 2L2 22h20L12 2zm0 3.8L18.4 18H5.6L12 5.8zM11 10v4h2v-4h-2zm0 5v2h2v-2h-2z"/>
+          </svg>
+        </div>
+        <span>BINTECH</span>
+      </a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="models.html" class="nav-link">Engagement Models</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link btn btn-primary" style="padding: 8px 20px; box-shadow: none;">Book Consultation</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-toggle" aria-label="Toggle Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- Page Header Hero -->
+  <section class="hero" style="padding-bottom: 60px;">
+    <div class="container">
+      <span class="hero-sub">Get In Touch</span>
+      <h1 class="text-gradient">Connect with our Technical Architects</h1>
+      <p class="hero-desc">Skip the sales pitch. Send your technical specs directly to our lead delivery engineers for an architecture assessment.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form & Hours Grid Section -->
+  <section class="section" style="border-top: 1px solid var(--border-color); padding-top: 60px;">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Column 1: Info Cards -->
+        <div class="contact-info-block">
+          <div class="info-card">
+            <h4>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Global Operational Hours
+            </h4>
+            <div class="info-details">
+              <p>We provide continuous development and live integration support across three primary operational shifts:</p>
+              <div class="hours-list" style="margin-top: 20px;">
+                <div class="hours-row">
+                  <span class="hours-timezone">US Eastern (EST)</span>
+                  <span class="hours-time">08:00 AM - 05:00 PM</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-timezone">Europe Central (CET)</span>
+                  <span class="hours-time">09:00 AM - 06:00 PM</span>
+                </div>
+                <div class="hours-row">
+                  <span class="hours-timezone">Asia-Pacific (AEST)</span>
+                  <span class="hours-time">08:00 AM - 05:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h4>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Procurement & Compliance
+            </h4>
+            <div class="info-details">
+              <p>BINTECH conforms to rigorous corporate vendor guidelines. Mutual Non-Disclosure Agreements (NDAs) are signed prior to deep architecture reviews.</p>
+              <p style="margin-top: 12px;"><strong>Contact Email:</strong> solutions@bintech.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Form Wrapper -->
+        <div class="form-wrapper" id="contactFormWrapper">
+          
+          <!-- Success Message Display (hidden by default) -->
+          <div class="success-message" id="contactSuccessMessage">
+            <div class="success-icon">
+              <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+            </div>
+            <h3>Intake Form Submitted Successfully</h3>
+            <p>Our solutions architects are reviewing your project request. You will receive an initial scoping layout within one business day.</p>
+            <button class="btn btn-teal" id="successResetBtn">Submit Another Request</button>
+          </div>
+
+          <!-- The Intake Form -->
+          <form class="contact-form" id="projectIntakeForm">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label" for="clientName">Full Name</label>
+                <input class="form-control" type="text" id="clientName" placeholder="e.g. Sarah Jenkins" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="clientEmail">Corporate Email</label>
+                <input class="form-control" type="email" id="clientEmail" placeholder="e.g. sjenkins@company.com" required>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label" for="companySize">Company Size</label>
+                <select class="form-control" id="companySize" required style="background-image: url('data:image/svg+xml;utf8,<svg fill=%27%2394a3b8%27 height=%2724%27 viewBox=%270 0 24 24%27 width=%2724%27 xmlns=%27http://www.w3.org/2000/svg%27><path d=%27M7 10l5 5 5-5z%27/></svg>'); background-repeat: no-repeat; background-position: right 10px center; -webkit-appearance: none; -moz-appearance: none; appearance: none; padding-right: 40px;">
+                  <option value="" disabled selected>Select size...</option>
+                  <option value="1-50">1 - 50 Employees</option>
+                  <option value="51-500">51 - 500 Employees</option>
+                  <option value="501-5000">501 - 5,000 Employees</option>
+                  <option value="5000+">5,000+ Employees (Enterprise)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="budgetRange">Estimated Budget</label>
+                <select class="form-control" id="budgetRange" required style="background-image: url('data:image/svg+xml;utf8,<svg fill=%27%2394a3b8%27 height=%2724%27 viewBox=%270 0 24 24%27 width=%2724%27 xmlns=%27http://www.w3.org/2000/svg%27><path d=%27M7 10l5 5 5-5z%27/></svg>'); background-repeat: no-repeat; background-position: right 10px center; -webkit-appearance: none; -moz-appearance: none; appearance: none; padding-right: 40px;">
+                  <option value="" disabled selected>Select budget...</option>
+                  <option value="sub-25k">Under $25,000</option>
+                  <option value="25k-100k">$25,000 - $100,000</option>
+                  <option value="100k-500k">$100,000 - $500,000</option>
+                  <option value="500k+">$500,000+ (Enterprise Scale)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Project Needs (Select all that apply)</label>
+              <div class="needs-grid">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="needs" value="data-migration">
+                  <span class="custom-checkbox"></span>
+                  <span>Data Migration (SSIS/ADF)</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" name="needs" value="genai">
+                  <span class="custom-checkbox"></span>
+                  <span>GenAI & RAG Deployment</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" name="needs" value="powerbi">
+                  <span class="custom-checkbox"></span>
+                  <span>Power BI Dashboards</span>
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" name="needs" value="support">
+                  <span class="custom-checkbox"></span>
+                  <span>Ongoing DevSecOps Support</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="projectBrief">Project Brief & Details</label>
+              <textarea class="form-control" id="projectBrief" placeholder="Describe the current architecture data sources, cluster configurations, or Generative AI objectives..." required></textarea>
+            </div>
+
+            <button class="btn btn-teal" type="submit" style="width:100%; margin-top: 10px;">Submit Request</button>
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2L2 22h20L12 2zm0 3.8L18.4 18H5.6L12 5.8zM11 10v4h2v-4h-2zm0 5v2h2v-2h-2z"/>
+              </svg>
+            </div>
+            <span>BINTECH</span>
+          </a>
+          <p class="footer-logo-desc">Global B2B Data Engineering & Generative AI consultants helping enterprise organizations scale efficiently.</p>
+          <div class="compliance-badges">
+            <span class="badge-placeholder">SOC 2 Type II</span>
+            <span class="badge-placeholder">ISO 27001</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Solutions</h5>
+          <ul class="footer-links">
+            <li><a href="services.html#data-engineering" class="footer-link">Data Engineering</a></li>
+            <li><a href="services.html#generative-ai" class="footer-link">Generative AI</a></li>
+            <li><a href="services.html#business-intelligence" class="footer-link">Business Intelligence</a></li>
+            <li><a href="services.html#tech-stack" class="footer-link">Tech Stack Grid</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Consulting</h5>
+          <ul class="footer-links">
+            <li><a href="models.html#project-delivery" class="footer-link">Project Delivery</a></li>
+            <li><a href="models.html#talent-augmentation" class="footer-link">Staff Augmentation</a></li>
+            <li><a href="models.html#ai-consultation" class="footer-link">AI Roadmapping</a></li>
+            <li><a href="about.html" class="footer-link">Global Capability</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Global Operations</h5>
+          <div class="footer-info">
+            <div class="footer-info-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+              <span>24/7 Operations Coverage</span>
+            </div>
+            <div class="footer-info-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>US • Europe • Asia-Pacific</span>
+            </div>
+            <div class="footer-info-item">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>solutions@bintech.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BINTECH Solutions. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Service</a>
+          <a href="#" class="footer-legal-link">Security Center</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
